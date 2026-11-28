@@ -10,5 +10,5 @@ no arguments to delete one file
 
 # Usage  
 To use an argument, simply run `python delete.py -argumenthere`  
-an example of using -d: `python delete.py -d`
+an example of using -d: `python delete.py -d`  
 same goes for -a.
